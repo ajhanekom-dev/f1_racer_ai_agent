@@ -1,0 +1,16 @@
+# F1 Racer AI Agent - Essential Dependencies
+
+# Language Model Integration  
+requests>=2.31.0
+
+# Natural Language Processing
+nltk>=3.8.1
+
+# CLI and User Interface
+rich>=13.6.0
+
+# Configuration and Environment
+python-dotenv>=1.0.0
+
+# Web Application Framework
+flask>=2.3.0
